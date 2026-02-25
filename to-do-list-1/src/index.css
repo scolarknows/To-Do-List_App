@@ -1,0 +1,85 @@
+body {
+  background-color: hsla(0, 0%, 0%, 0.699);
+}
+
+.app {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+button {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  margin: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+input[type='text'] {
+  font-size: 1.4rem;
+  color: hsla(0, 0%, 0%, 0.329);
+  height: 45px;
+  width: 500px;
+  border-radius: 5px;
+  border: 3px solid rgba(0, 0, 0, 0.308);
+}
+
+.add-button {
+  background-color: rgba(0, 192, 0, 0.74);
+}
+
+.add-button:hover {
+  background-color: rgba(0, 128, 0, 0.733);
+}
+
+.delete-button {
+  background-color: rgba(247, 39, 39, 0.767);
+}
+
+.delete-button:hover {
+  background-color: red;
+}
+
+.move-button {
+  background-color: rgb(0, 110, 255);
+}
+
+.move-button:hover {
+  background-color: rgba(0, 0, 255, 0.829);
+}
+
+.toggle-task-button {
+  background-color: rgb(180, 1, 180);
+}
+
+.toggle-task-button:hover {
+  background-color: purple;
+}
+
+ol {
+  padding: 0%;
+}
+
+li {
+  font-size: 2rem;
+  font-weight: bold;
+  background-color: rgb(240, 238, 238);
+  border: 3px solid rgba(128, 128, 128, 0.178);
+  border-radius: 5px;
+  margin: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.text {
+  flex: 1;
+}
